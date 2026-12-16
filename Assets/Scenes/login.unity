@@ -535,6 +535,57 @@ PrefabInstance:
       propertyPath: m_Name
       value: Canvas
       objectReference: {fileID: 0}
+    - target: {fileID: 765102513775519422, guid: 403ab0d7d4c293e42be4312de373e084, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 1250
+      objectReference: {fileID: 0}
+    - target: {fileID: 765102513775519422, guid: 403ab0d7d4c293e42be4312de373e084, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 856
+      objectReference: {fileID: 0}
+    - target: {fileID: 765102513775519422, guid: 403ab0d7d4c293e42be4312de373e084, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 765102513775519422, guid: 403ab0d7d4c293e42be4312de373e084, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1638429976286322349, guid: 403ab0d7d4c293e42be4312de373e084, type: 3}
+      propertyPath: m_text
+      value: "\u2022 telefon nummer: \n\tVores: +123 456 789 \n\tTandl\xE6ge: +00
+        00 00 00\n\n\u2022 Vores Email:\n\tname@example.com"
+      objectReference: {fileID: 0}
+    - target: {fileID: 2162074437869231762, guid: 403ab0d7d4c293e42be4312de373e084, type: 3}
+      propertyPath: m_Name
+      value: KontaktBttn
+      objectReference: {fileID: 0}
+    - target: {fileID: 2489666464315532939, guid: 403ab0d7d4c293e42be4312de373e084, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 2489666464315532939, guid: 403ab0d7d4c293e42be4312de373e084, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 673378473404984823, guid: 403ab0d7d4c293e42be4312de373e084, type: 3}
+      propertyPath: m_UiScaleMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 673378473404984823, guid: 403ab0d7d4c293e42be4312de373e084, type: 3}
+      propertyPath: m_MatchWidthOrHeight
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 673378473404984823, guid: 403ab0d7d4c293e42be4312de373e084, type: 3}
+      propertyPath: m_ReferenceResolution.x
+      value: 1920
+      objectReference: {fileID: 0}
+    - target: {fileID: 673378473404984823, guid: 403ab0d7d4c293e42be4312de373e084, type: 3}
+      propertyPath: m_ReferenceResolution.y
+      value: 1080
+      objectReference: {fileID: 0}
+      objectReference: {fileID: 0}
+>>>>>>> 84d3773 (update)
     - target: {fileID: 2489666464315532939, guid: 403ab0d7d4c293e42be4312de373e084, type: 3}
       propertyPath: m_AnchoredPosition.x
       value: 0
@@ -544,9 +595,21 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2741996609220938476, guid: 403ab0d7d4c293e42be4312de373e084, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 2741996609220938476, guid: 403ab0d7d4c293e42be4312de373e084, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 467785337}
+    - target: {fileID: 2741996609220938476, guid: 403ab0d7d4c293e42be4312de373e084, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_IntArgument
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2741996609220938476, guid: 403ab0d7d4c293e42be4312de373e084, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgument
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 3085855067446648772, guid: 403ab0d7d4c293e42be4312de373e084, type: 3}
       propertyPath: m_Pivot.x
       value: 0
