@@ -15,6 +15,11 @@ public class menuSwitching : MonoBehaviour
         SceneManager.LoadScene(scene.name);
     }
 
+    public void LoadScene(int sceneID)
+    {
+        SceneManager.LoadScene(sceneID);
+    }
+
     public void Enable()
     {
         if (objectToToggle != null)
