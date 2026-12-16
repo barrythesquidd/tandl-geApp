@@ -34,10 +34,10 @@ public class menuSwitching : MonoBehaviour
     public void openurl()
     {
         Application.OpenURL("https://ringsted.dk/da/borger/boern-unge-familie/den-kommunale-tandpleje");
+        ToggleObject();
     }
 
-
-public void Disable()
+    public void Disable()
     {
         PlayAnimation(disabledAnimation);
 
@@ -45,6 +45,18 @@ public void Disable()
         {
             objectToToggle.SetActive(false);
         }
+    }
+
+    public void ToggleObject()
+    {
+        if (objectToToggle == null)
+        {
+            return;
+        }
+
+        bool shouldEnable = !objectToToggle.activeSelf;
+        objectToToggle.SetActive(shouldEnable);
+        PlayAnimation(shouldEnable ? enabledAnimation : disabledAnimation);
     }
 
     private void PlayAnimation(string animationName)
