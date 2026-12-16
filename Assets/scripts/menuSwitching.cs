@@ -14,10 +14,7 @@ public class menuSwitching : MonoBehaviour
     {
         SceneManager.LoadScene(scene.name);
     }
-    public void LoadScene(int sceneID)
-    {
-        SceneManager.LoadScene(sceneID);
-    }
+
     public void Enable()
     {
         if (objectToToggle != null)
@@ -26,13 +23,7 @@ public class menuSwitching : MonoBehaviour
         }
 
         PlayAnimation(enabledAnimation);
-    }
-
-    public void OpenURL()
-    {
-        Application.OpenURL("https://ringsted.dk/da/borger/boern-unge-familie/den-kommunale-tandpleje");
-        Debug.Log("is this working?");
-    }
+    }           
 
     public void Disable()
     {
