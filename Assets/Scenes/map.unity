@@ -119,6 +119,25 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &25945383 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5609023546057356369, guid: 403ab0d7d4c293e42be4312de373e084, type: 3}
+  m_PrefabInstance: {fileID: 946778783}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &25945385
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 25945383}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97ab95efd1805894980dc034cd8345c1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIGradient
+  topLeftColor: {r: 0.15, g: 0.68, b: 0.89, a: 1}
+  bottomRightColor: {r: 0.11, g: 0.36, b: 0.67, a: 1}
 --- !u!1 &51222942
 GameObject:
   m_ObjectHideFlags: 0
@@ -230,6 +249,25 @@ RectTransform:
   m_AnchoredPosition: {x: 187.52522, y: 248.4975}
   m_SizeDelta: {x: 140, y: 20}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!1 &283827063 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8250615316096869788, guid: 403ab0d7d4c293e42be4312de373e084, type: 3}
+  m_PrefabInstance: {fileID: 946778783}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &283827065
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 283827063}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97ab95efd1805894980dc034cd8345c1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIGradient
+  topLeftColor: {r: 0.15, g: 0.68, b: 0.89, a: 1}
+  bottomRightColor: {r: 0.11, g: 0.36, b: 0.67, a: 1}
 --- !u!1 &354719479
 GameObject:
   m_ObjectHideFlags: 0
@@ -673,7 +711,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1269420572562929152, guid: 403ab0d7d4c293e42be4312de373e084, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 710.50146
+      value: 718
       objectReference: {fileID: 0}
     - target: {fileID: 2069080528394048738, guid: 403ab0d7d4c293e42be4312de373e084, type: 3}
       propertyPath: m_Color.b
@@ -858,7 +896,19 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 3085855067446648772, guid: 403ab0d7d4c293e42be4312de373e084, type: 3}
       insertIndex: -1
       addedObject: {fileID: 864641571}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5609023546057356369, guid: 403ab0d7d4c293e42be4312de373e084, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 25945385}
+    - targetCorrespondingSourceObject: {fileID: 8662851421702232015, guid: 403ab0d7d4c293e42be4312de373e084, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1687546951}
+    - targetCorrespondingSourceObject: {fileID: 4390818603236944668, guid: 403ab0d7d4c293e42be4312de373e084, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2124627844}
+    - targetCorrespondingSourceObject: {fileID: 8250615316096869788, guid: 403ab0d7d4c293e42be4312de373e084, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 283827065}
   m_SourcePrefab: {fileID: 100100000, guid: 403ab0d7d4c293e42be4312de373e084, type: 3}
 --- !u!1 &1055525289
 GameObject:
@@ -1101,6 +1151,25 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1436225126}
   m_CullTransparentMesh: 1
+--- !u!1 &1687546949 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8662851421702232015, guid: 403ab0d7d4c293e42be4312de373e084, type: 3}
+  m_PrefabInstance: {fileID: 946778783}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1687546951
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1687546949}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97ab95efd1805894980dc034cd8345c1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIGradient
+  topLeftColor: {r: 0.15, g: 0.68, b: 0.89, a: 1}
+  bottomRightColor: {r: 0.11, g: 0.36, b: 0.67, a: 1}
 --- !u!1 &1701836915
 GameObject:
   m_ObjectHideFlags: 0
@@ -1394,6 +1463,25 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!1 &2124627842 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4390818603236944668, guid: 403ab0d7d4c293e42be4312de373e084, type: 3}
+  m_PrefabInstance: {fileID: 946778783}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2124627844
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2124627842}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97ab95efd1805894980dc034cd8345c1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIGradient
+  topLeftColor: {r: 0.15, g: 0.68, b: 0.89, a: 1}
+  bottomRightColor: {r: 0.11, g: 0.36, b: 0.67, a: 1}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
