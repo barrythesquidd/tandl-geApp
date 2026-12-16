@@ -26,6 +26,14 @@ public class DarkModernCalendarUI : MonoBehaviour
     private Transform daysGrid;
     private Text selectedDateLabel;
     private Font font;
+<<<<<<< Updated upstream
+=======
+    private InputAction pointAction;
+    private InputAction clickAction;
+    private InputAction submitAction;
+    private InputAction cancelAction;
+    private InputActionAsset uiActionsAsset;
+>>>>>>> Stashed changes
 
     private static readonly string[] Weekdays = { "MON", "TUE", "WED", "THU", "FRI", "SAT", "SUN" };
 
@@ -41,10 +49,66 @@ public class DarkModernCalendarUI : MonoBehaviour
 
     private void EnsureEventSystem()
     {
+<<<<<<< Updated upstream
         if (FindObjectOfType<EventSystem>() != null) return;
 
         var eventObject = new GameObject("EventSystem", typeof(EventSystem), typeof(InputSystemUIInputModule));
         eventObject.GetComponent<InputSystemUIInputModule>().AssignDefaultActions();
+=======
+        var eventSystem = FindFirstObjectByType<EventSystem>();
+        if (eventSystem == null)
+            eventSystem = new GameObject("EventSystem", typeof(EventSystem)).GetComponent<EventSystem>();
+
+        var legacyModule = eventSystem.GetComponent<StandaloneInputModule>();
+        if (legacyModule != null) Destroy(legacyModule);
+
+        var module = eventSystem.GetComponent<InputSystemUIInputModule>();
+        if (module == null) module = eventSystem.gameObject.AddComponent<InputSystemUIInputModule>();
+
+        // Explicit bindings avoid depending on the editor's optional default UI actions asset.
+        if (pointAction == null)
+        {
+            uiActionsAsset = ScriptableObject.CreateInstance<InputActionAsset>();
+            var uiActionMap = new InputActionMap("UI");
+            uiActionsAsset.AddActionMap(uiActionMap);
+
+            pointAction = uiActionMap.AddAction("Point", InputActionType.PassThrough);
+            pointAction.AddBinding("<Mouse>/position");
+            pointAction.AddBinding("<Touchscreen>/primaryTouch/position");
+
+            clickAction = uiActionMap.AddAction("Click", InputActionType.PassThrough);
+            clickAction.AddBinding("<Mouse>/leftButton");
+            clickAction.AddBinding("<Touchscreen>/primaryTouch/press");
+
+            submitAction = uiActionMap.AddAction("Submit", InputActionType.Button);
+            submitAction.AddBinding("<Keyboard>/enter");
+            submitAction.AddBinding("<Keyboard>/numpadEnter");
+            submitAction.AddBinding("<Gamepad>/buttonSouth");
+
+            cancelAction = uiActionMap.AddAction("Cancel", InputActionType.Button);
+            cancelAction.AddBinding("<Keyboard>/escape");
+            cancelAction.AddBinding("<Gamepad>/buttonEast");
+
+            uiActionsAsset.Enable();
+        }
+
+        module.point = InputActionReference.Create(pointAction);
+        module.leftClick = InputActionReference.Create(clickAction);
+        module.submit = InputActionReference.Create(submitAction);
+        module.cancel = InputActionReference.Create(cancelAction);
+        module.enabled = false;
+        module.enabled = true;
+        eventSystem.enabled = true;
+    }
+
+    private void DisposeInputActions()
+    {
+        uiActionsAsset?.Disable();
+        if (uiActionsAsset != null)
+            Destroy(uiActionsAsset);
+        uiActionsAsset = null;
+        pointAction = clickAction = submitAction = cancelAction = null;
+>>>>>>> Stashed changes
     }
 
     private void BuildUI()
