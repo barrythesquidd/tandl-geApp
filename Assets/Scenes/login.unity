@@ -1035,6 +1035,22 @@ PrefabInstance:
       propertyPath: m_Name
       value: Canvas
       objectReference: {fileID: 0}
+    - target: {fileID: 4540725738905801596, guid: d7c3a4989424b614f8c03feea9d05ee5, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 640
+      objectReference: {fileID: 0}
+    - target: {fileID: 4540725738905801596, guid: d7c3a4989424b614f8c03feea9d05ee5, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 640
+      objectReference: {fileID: 0}
+    - target: {fileID: 4540725738905801596, guid: d7c3a4989424b614f8c03feea9d05ee5, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -2.2345953
+      objectReference: {fileID: 0}
+    - target: {fileID: 4540725738905801596, guid: d7c3a4989424b614f8c03feea9d05ee5, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 71.35048
+      objectReference: {fileID: 0}
     - target: {fileID: 6004101821491422748, guid: d7c3a4989424b614f8c03feea9d05ee5, type: 3}
       propertyPath: m_IsActive
       value: 0
