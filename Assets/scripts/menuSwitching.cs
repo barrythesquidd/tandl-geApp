@@ -28,9 +28,16 @@ public class menuSwitching : MonoBehaviour
         }
 
         PlayAnimation(enabledAnimation);
-    }           
+    }
 
-    public void Disable()
+
+    public void openurl()
+    {
+        Application.OpenURL("https://ringsted.dk/da/borger/boern-unge-familie/den-kommunale-tandpleje");
+    }
+
+
+public void Disable()
     {
         PlayAnimation(disabledAnimation);
 

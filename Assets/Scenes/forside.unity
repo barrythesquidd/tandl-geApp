@@ -2550,10 +2550,10 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 992783523}
         m_TargetAssemblyTypeName: menuSwitching, Assembly-CSharp
-        m_MethodName: LoadScene
-        m_Mode: 2
+        m_MethodName: openurl
+        m_Mode: 1
         m_Arguments:
-          m_ObjectArgument: {fileID: 102900000, guid: 6cbf1be7fb33ea14bbce3028d5ad241a, type: 3}
+          m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
